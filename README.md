@@ -6,7 +6,7 @@
 </head>
 <body>
 <!-- 替换 href 后的内容为你要跳转的目标网页地址 -->
-<a href="https://www.baidu.com" target="_blank">
+<a href=https://pic.imgdd.cc.luyb.ludns.top/item/6904e0d0c1e670973111458b.jpg" target="_blank">
   <img src="https://pic.imgdd.cc.luyb.ludns.top/item/6904e0d0c1e670973111458b.jpg" 
        class="jump-img" 
        alt="点击跳转">
